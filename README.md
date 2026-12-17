@@ -77,7 +77,7 @@ Prepare three domains or subdomains before installation:
 
 Execute the following command to begin installation:
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/eGamesAPI/remnawave-reverse-proxy/refs/heads/main/install_remnawave.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/Eugene-beginning-of-the-path/remnawave-reverse-proxy/refs/heads/main/install_remnawave.sh)
 ```
 
 If GitHub is unreachable, use the jsDelivr mirror:
